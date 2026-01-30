@@ -1,0 +1,266 @@
+[2025-10-13 02:58:07] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:01:27] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:06:57] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:09:40] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:10:43] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:12:12] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:12:41] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:15:44] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:16:55] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:17:22] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:17:28] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:19:54] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:23:48] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:25:24] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:25:49] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:26:34] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:28:33] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:28:36] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 03:30:42] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 08:02:28] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 08:06:50] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 08:06:53] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 08:06:53] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 08:06:53] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 08:08:58] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 08:13:40] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 08:14:18] ERROR: Failed to load services: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+[2025-10-13 08:18:00] ERROR: Order submission failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'order_status_id' in 'field list'
+[2025-10-13 08:18:10] ERROR: Order submission failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'order_status_id' in 'field list'
+[2025-10-13 08:18:22] ERROR: Order submission failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'order_status_id' in 'field list'
+[2025-10-13 08:33:56] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_portal.php (line 20): Undefined array key "weight_kg"
+[2025-10-13 08:33:56] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_portal.php (line 21): Undefined array key "total_amount"
+[2025-10-13 08:48:03] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\manage_customers.php (line 29): Undefined array key "phone_number"
+[2025-10-13 08:48:03] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\manage_customers.php (line 29): Undefined array key "phone_number"
+[2025-10-13 08:49:59] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\manage_customers.php (line 29): Undefined array key "phone_number"
+[2025-10-13 08:49:59] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\manage_customers.php (line 29): Undefined array key "phone_number"
+[2025-10-26 16:46:12] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 97): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-10-26 16:46:12] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 98): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-10-26 16:56:24] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 103): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-10-26 16:56:24] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 104): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-10-26 20:46:20] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 584): Undefined variable $totalPages
+[2025-10-26 20:46:28] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 584): Undefined variable $totalPages
+[2025-10-26 20:46:33] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 584): Undefined variable $totalPages
+[2025-10-26 20:46:35] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 584): Undefined variable $totalPages
+[2025-10-26 21:06:06] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 559): Undefined variable $totalPages
+[2025-10-26 21:08:55] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 530): Undefined variable $totalPages
+[2025-10-26 21:09:28] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 530): Undefined variable $totalPages
+[2025-10-26 21:09:31] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 530): Undefined variable $totalPages
+[2025-10-26 21:09:43] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 530): Undefined variable $totalPages
+[2025-10-26 21:09:50] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 530): Undefined variable $totalPages
+[2025-10-26 21:15:46] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-26 21:16:07] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-26 21:16:08] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-26 21:16:28] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-26 21:16:34] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-26 21:16:42] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 09:55:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 09:55:17] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 09:56:39] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 09:58:26] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 09:58:33] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 09:58:45] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:07:04] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:09:28] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:09:40] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:09:53] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:18:50] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:31:51] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:32:19] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:52:43] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:52:44] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 10:52:47] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 11:18:54] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 13:02:57] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 13:03:13] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 562): Undefined variable $totalPages
+[2025-10-27 13:07:15] ERROR: Uncaught Exception: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'od.quantity' in 'field list'
+[2025-10-27 13:10:46] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:10:48] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:10:53] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:10:55] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:10:59] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:12:59] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:13:00] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:13:15] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:13:18] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:13:45] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:13:50] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 13:13:58] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 15:22:06] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 15:22:26] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 15:29:06] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 15:29:07] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 15:31:05] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-10-27 15:31:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 609): Undefined variable $totalPages
+[2025-11-10 20:32:31] ERROR: Database connection failed: SQLSTATE[HY000] [1049] Unknown database 'laundry_shop_db'
+[2025-11-10 20:41:47] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Undefined variable $customers
+[2025-11-10 20:41:47] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Trying to access array offset on value of type null
+[2025-11-10 20:41:47] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:41:47] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Undefined variable $customers
+[2025-11-10 20:41:47] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Trying to access array offset on value of type null
+[2025-11-10 20:41:47] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:42:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Undefined variable $customers
+[2025-11-10 20:42:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Trying to access array offset on value of type null
+[2025-11-10 20:42:11] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:42:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Undefined variable $customers
+[2025-11-10 20:42:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Trying to access array offset on value of type null
+[2025-11-10 20:42:11] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:43:12] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-10 20:43:16] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-10 20:43:26] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-10 20:47:25] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Undefined variable $customers
+[2025-11-10 20:47:25] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Trying to access array offset on value of type null
+[2025-11-10 20:47:25] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:47:25] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Undefined variable $customers
+[2025-11-10 20:47:25] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Trying to access array offset on value of type null
+[2025-11-10 20:47:25] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:47:31] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Undefined variable $customers
+[2025-11-10 20:47:31] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Trying to access array offset on value of type null
+[2025-11-10 20:47:31] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:47:31] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Undefined variable $customers
+[2025-11-10 20:47:31] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Trying to access array offset on value of type null
+[2025-11-10 20:47:31] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:47:37] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Undefined variable $customers
+[2025-11-10 20:47:37] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): Trying to access array offset on value of type null
+[2025-11-10 20:47:37] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 168): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:47:37] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Undefined variable $customers
+[2025-11-10 20:47:37] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): Trying to access array offset on value of type null
+[2025-11-10 20:47:37] ERROR: PHP Error [8192] in C:\xampp\htdocs\myprojects\laundry_shop_system\client\order_landing.php (line 169): htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+[2025-11-10 20:54:16] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-10 21:09:08] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-10 21:10:59] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-10 21:11:02] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-10 21:11:07] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-10 21:11:14] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-11 10:34:01] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-11 10:34:10] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-11 10:34:22] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-29 17:10:45] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-29 17:10:57] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-29 17:11:02] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-29 17:11:14] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-29 17:11:27] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:28:30] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:28:34] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:28:35] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:29:00] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:29:08] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:29:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:29:14] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:29:16] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:29:25] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:29:31] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:29:34] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:29:36] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:30:56] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:30:58] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:31:00] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:31:02] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:37:17] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:40:25] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:43:23] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:46:30] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:46:33] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:46:35] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:46:37] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:46:38] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:46:39] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:46:50] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:49:25] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 610): Undefined variable $totalPages
+[2025-11-30 18:51:40] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:51:42] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:53:23] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:53:27] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:53:28] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:53:30] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:53:44] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:54:22] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:54:25] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:55:03] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:55:15] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-11-30 18:59:24] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 627): Undefined variable $totalPages
+[2025-11-30 18:59:26] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 627): Undefined variable $totalPages
+[2025-11-30 19:01:10] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 627): Undefined variable $totalPages
+[2025-11-30 19:02:01] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 627): Undefined variable $totalPages
+[2025-11-30 19:02:02] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 627): Undefined variable $totalPages
+[2025-11-30 19:04:23] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 627): Undefined variable $totalPages
+[2025-11-30 19:04:24] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 627): Undefined variable $totalPages
+[2025-11-30 19:04:25] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 627): Undefined variable $totalPages
+[2025-11-30 19:09:03] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 600): Undefined variable $totalPages
+[2025-11-30 19:09:08] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 600): Undefined variable $totalPages
+[2025-11-30 19:09:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 600): Undefined variable $totalPages
+[2025-11-30 19:09:14] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 600): Undefined variable $totalPages
+[2025-11-30 19:11:51] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 600): Undefined variable $totalPages
+[2025-11-30 19:15:57] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 627): Undefined variable $totalPages
+[2025-11-30 19:17:23] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 19:17:28] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 19:19:52] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 19:22:22] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 19:22:23] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 19:31:29] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 19:31:36] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 19:36:48] ERROR: Uncaught Exception: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'od.quantity' in 'field list'
+[2025-11-30 19:58:46] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 19:58:49] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 19:59:31] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-11-30 20:04:05] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-01 14:12:57] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-01 14:13:00] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-01 14:16:40] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 17:57:28] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 17:57:34] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 17:57:41] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 17:58:07] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 17:59:18] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 17:59:54] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:04:37] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:04:38] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:04:40] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:14:48] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:15:05] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:16:48] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:16:49] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:16:55] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:25:24] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:33:34] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:33:36] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:37:44] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:37:46] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 665): Undefined variable $totalPages
+[2025-12-13 18:41:14] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 614): Undefined variable $totalPages
+[2025-12-13 19:02:39] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 647): Undefined variable $totalPages
+[2025-12-13 19:02:41] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 647): Undefined variable $totalPages
+[2025-12-13 19:02:42] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 647): Undefined variable $totalPages
+[2025-12-13 19:57:48] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 19:58:00] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 19:58:10] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 19:58:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 19:58:13] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 19:58:20] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:10:41] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:10:43] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:10:45] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:10:47] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:10:50] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:11:02] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:12:11] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:12:12] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:44:53] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:47:41] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:47:42] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 615): Undefined variable $totalPages
+[2025-12-13 20:51:22] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 628): Undefined variable $totalPages
+[2025-12-13 20:52:12] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 628): Undefined variable $totalPages
+[2025-12-13 20:56:44] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 628): Undefined variable $totalPages
+[2025-12-13 21:11:04] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 628): Undefined variable $totalPages
+[2025-12-13 21:11:05] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 628): Undefined variable $totalPages
+[2025-12-13 21:11:06] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 628): Undefined variable $totalPages
+[2025-12-13 21:11:07] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 628): Undefined variable $totalPages
+[2025-12-13 21:24:29] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 651): Undefined variable $totalPages
+[2025-12-13 21:24:29] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 668): Undefined variable $orders
+[2025-12-13 21:24:29] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 668): foreach() argument must be of type array|object, null given
+[2025-12-13 21:24:37] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 651): Undefined variable $totalPages
+[2025-12-13 21:24:42] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 651): Undefined variable $totalPages
+[2025-12-13 21:24:43] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 651): Undefined variable $totalPages
+[2025-12-13 21:25:00] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 651): Undefined variable $totalPages
+[2025-12-13 21:25:03] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 651): Undefined variable $totalPages
+[2025-12-13 21:25:07] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 651): Undefined variable $totalPages
+[2025-12-13 21:25:10] ERROR: PHP Error [2] in C:\xampp\htdocs\myprojects\laundry_shop_system\admin\admin_dashboard.php (line 651): Undefined variable $totalPages
